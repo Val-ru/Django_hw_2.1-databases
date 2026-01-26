@@ -5,7 +5,7 @@ from django.db import models
 # Create your models here.
 class Phone(models.Model):
     # TODO: Добавьте требуемые поля
-    # id = models.IntegerField
+    id = models.IntegerField
     name = models.CharField(max_length=100)
     price = models.IntegerField()
     image = models.ImageField(upload_to='phones')
